@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Move </title>
+    <style>
+        
+        body{
+            background-color: teal;
+        }
+   
+
+    </style>
+
+</head>
+<body>
+    <h2>Login </h2>
+     <div>
+    <label for="username">Username:</label><br>
+    <input type="text" id ="Username :" placeholder="Limbukile" minlength="3" required>
+    </div>
+
+    <div class=" Personal-data">
+        <label for="password">password:</label><br>
+        <input type="password" name="password" id="password" placeholder="Mnkabane Keli30@!" maxlength="10" required>
+         <Style>
+            .Personal-data{
+            font-style: initial;
+            font-size: medium;
+            background-origin: padding-box;
+            background-color: color-mix(in srgb, rgba(85, 13, 218, 0.28) 30, color percentage);
+
+        }
+         </Style>
+    </div>
+    <div>
+        <label for="email">email</label><br>
+        <input type="email" name="email" id="email" placeholder="Limbukilelimbo@gmail.com" required><br>
+    </div>
+    <div>
+        <label for="Phone">Tel number</label><br>
+        <input type="tel" name="Tel Number" id="number" placeholder="123-456-6789" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4} " required><br>
+    </div>
+    <div class=" Birthday">
+        <label for="Birthday">Birthday:</label><br>
+        <input type="datetime-local" name="Birthday" id="Birthday">
+    </div>
+    <div class="Title ">
+        <label for="title">title: </label>
+
+        <label for="Mr."> Mr. </label>
+        <input type="radio"  value="Mr." id="Mr." name = " Birthday">
+
+        <label for="Mrs.">Mrs.</label>
+        <input type="radio"   value ="Mrs" id = "Mrs."name = " Birthday">
+
+        <label for="Miss.">Miss.</label>
+        <input type="radio"  value = "Miss." id="Miss."name = " Birthday">
+    </div>
+    <div class=" payment">
+        <label for="payment">payment method : </label>
+        <select >
+            <option value="Master Card">Master Card </option>
+            <option value="Visa">Visa</option>
+            <option value="gifts Card">gifts Card</option>
+        </select><br>
+    </div>
+    
+    <div class="Subscribe">
+        <label for="Subscribe">Subscribe</label><br>
+        <input type="checkbox" name="Subscribe" id="Subscribe">
+    </div><br>
+    <div class=" Comment">
+        <label for="Comment">Comment :</label>
+        <textarea name="Comment" id="Comment">Comment:</textarea><br>
+    </div>
+    <div>
+        <button type="submit">Submit</button><br>
+    </div>
+    <div class="reset bnt"> 
+        <button type="reset">reset</button><br>
+    </div>
+</body>
+</html>
